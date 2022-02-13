@@ -50,7 +50,7 @@ https://www.dropbox.com/s/xo45d125xb5gs4d/08.mp4
 
 # day09
 device = 💻  
-https://hokuto-kato.github.io/daily-ui/09/
+https://hokuto-kato.github.io/daily-ui/09/  
 https://www.dropbox.com/s/qz5ee5vn9fgwyd1/09.mp4
 - canvas
 
@@ -71,12 +71,12 @@ https://www.dropbox.com/s/oa1jkzzlqyvw67r/12.mp4
 
 # day13
 device = 💻  
-https://hokuto-kato.github.io/daily-ui/13/
+https://hokuto-kato.github.io/daily-ui/13/  
 https://www.dropbox.com/s/79ttszmsj24lqsv/13.mp4
 
 # day14
 device = 💻  
-https://hokuto-kato.github.io/daily-ui/14/ 
+https://hokuto-kato.github.io/daily-ui/14/  
 https://www.dropbox.com/s/30glmuwxn7cmirl/14.mp4  
 - typewriter  
 - async/await  
