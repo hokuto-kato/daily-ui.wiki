@@ -101,3 +101,9 @@ https://hokuto-kato.github.io/daily-ui/17/
 https://www.dropbox.com/s/9xz41j80ovqq3zr/17.mp4
 - search箇所で「フォームの要素にラベルが関連付けられていません」と怒られる。  
 `aria-label="search"`を付与することにより解決。
+
+# day20
+Mercari Web版 に Workbox で Service Worker を導入する話 ｜ メルカリエンジニアリング  
+https://engineering.mercari.com/blog/entry/2017-12-19-workbox/  
+Class： GenerateSW  ｜  Workbox  ｜  Google Developers  
+https://developers.google.com/web/tools/workbox/reference-docs/latest/module-workbox-webpack-plugin.GenerateSW#GenerateSW
