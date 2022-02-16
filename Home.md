@@ -10,9 +10,6 @@ preloadJS
 # day04
 webP可否判別
 
-
-# day05
-
 # day06
 - Web Animations API
 
@@ -20,20 +17,11 @@ webP可否判別
 - `writing-mode: vertical-rl;`
 - Web Animations API
 
-
 # day08
 - slideToggle
 
 # day09
 - canvas
-
-# day10
-
-# day11
-
-# day12
-
-# day13
 
 # day14
 - typewriter  
