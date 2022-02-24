@@ -1,46 +1,50 @@
-# day01
+# 01
 visually-hidden
 
-# day02
+# 02
 glide.js
 
-# day03
+# 03
 preloadJS
 
-# day04
+# 04
 webP可否判別
 
-# day06
+# 06
 - Web Animations API
 
-# day07
+# 07
 - `writing-mode: vertical-rl;`
 - Web Animations API
 
-# day08
+# 08
 - slideToggle
 
-# day09
+# 09
 - canvas
 
-# day14
+# 14
 - typewriter  
 - async/await  
 
-# day15
+# 15
 - localstorage
 - glide.js
 
-# day16
+# 16
 - async/await  
 - while
 
-# day17
+# 17
 - search箇所で「フォームの要素にラベルが関連付けられていません」と怒られる。  
 `aria-label="search"`を付与することにより解決。
 
-# day20
+# 20
 Mercari Web版 に Workbox で Service Worker を導入する話 ｜ メルカリエンジニアリング  
 https://engineering.mercari.com/blog/entry/2017-12-19-workbox/  
 Class： GenerateSW  ｜  Workbox  ｜  Google Developers  
 https://developers.google.com/web/tools/workbox/reference-docs/latest/module-workbox-webpack-plugin.GenerateSW#GenerateSW
+
+# 31
+VincentGarreau/particles.js： A lightweight JavaScript library for creating particles  
+https://github.com/VincentGarreau/particles.js/  
