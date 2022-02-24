@@ -50,3 +50,7 @@ VincentGarreau/particles.js： A lightweight JavaScript library for creating par
 https://github.com/VincentGarreau/particles.js/  
 https://vincentgarreau.com/particles.js/  
 ↑でパターンを作成し、codepenで出力結果のソースを見ることができる。
+
+clip-pathでDOMにマスクを掛けつつdrop-shadowで影を落とす 😷 - みかづきブログ・カスタム  
+https://blog.kimizuka.org/entry/2021/06/14/162521?utm_source=feed  
+影の落とし方。
