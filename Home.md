@@ -70,3 +70,20 @@ https://swiperjs.com/
 # 33
 Web Audio APIでマイクから音声を取得してWebGLでビジュアライゼーションする - Qiita  
 https://qiita.com/aa_debdeb/items/3e29391d6fbb1c93fd36
+
+Visualizations with Web Audio API - Web API ｜ MDN  
+https://developer.mozilla.org/ja/docs/Web/API/Web_Audio_API/Visualizations_with_Web_Audio_API#creating_a_waveformoscilloscope  
+
+Mic Audio Visualization  
+https://codepen.io/lumio/pen/WJNPQN  
+
+Visualizing Music with p5.js  
+https://therewasaguy.github.io/p5-music-viz/  
+
+p5.js-sound/examples/FFT_scaleOneThirdOctave at main · processing/p5.js-sound  
+https://github.com/processing/p5.js-sound/tree/main/examples/FFT_scaleOneThirdOctave  
+https://therewasaguy.github.io/p5-music-viz/demos/05_fft_scaleOneThirdOctave/  
+
+
+CSSアニメーションで実現！ コピペで使えるマイクロインタラクション - ICS MEDIA  
+https://ics.media/entry/15130/  
