@@ -46,6 +46,14 @@ Class： GenerateSW  ｜  Workbox  ｜  Google Developers
 https://developers.google.com/web/tools/workbox/reference-docs/latest/module-workbox-webpack-plugin.GenerateSW#GenerateSW
 
 # 31
+Blobmaker - Make organic SVG shapes for your next design  
+https://www.blobmaker.app/  
+ふわふわシルエット作成。
+
+SVGモーフィングで「流体シェイプ」をモフモフさせる – SWELLカスタマイズ - POINT OF VIEW　略して、ポイビュー。  
+https://point-of-view.blog/swell-tips-svg-morphing-customize/  
+SVG Morphのやりかた。
+
 VincentGarreau/particles.js： A lightweight JavaScript library for creating particles  
 https://github.com/VincentGarreau/particles.js/  
 https://vincentgarreau.com/particles.js/  
