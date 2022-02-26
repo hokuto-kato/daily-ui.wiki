@@ -90,6 +90,9 @@ https://www.youtube.com/watch?v=p8nCYCfxOhw&list=PLFzsFUO-y0HBN4XSfV9JosFZixuTPX
 p5.js Web Editor ｜ js6450's sketches  
 https://editor.p5js.org/js6450/sketches  
 
+ユーザーオーディオの取得におけるGoogleChromeJavascriptの問題-AudioContextの開始が許可されませんでした-StackOverflow  
+https://stackoverflow.com/questions/55026293/google-chrome-javascript-issue-in-getting-user-audio-the-audiocontext-was-not  
+
 CSSアニメーションで実現！ コピペで使えるマイクロインタラクション - ICS MEDIA  
 https://ics.media/entry/15130/  
 
