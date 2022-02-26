@@ -84,6 +84,14 @@ p5.js-sound/examples/FFT_scaleOneThirdOctave at main · processing/p5.js-sound
 https://github.com/processing/p5.js-sound/tree/main/examples/FFT_scaleOneThirdOctave  
 https://therewasaguy.github.io/p5-music-viz/demos/05_fft_scaleOneThirdOctave/  
 
+Creative Coding with Codecademy #8： Audio Visualizations with p5.sound.js - YouTube  
+https://www.youtube.com/watch?v=p8nCYCfxOhw&list=PLFzsFUO-y0HBN4XSfV9JosFZixuTPX0HC&index=8  
+
+p5.js Web Editor ｜ js6450's sketches  
+https://editor.p5js.org/js6450/sketches  
 
 CSSアニメーションで実現！ コピペで使えるマイクロインタラクション - ICS MEDIA  
 https://ics.media/entry/15130/  
+
+要素の document.onresize のような ResizeObserver  
+https://web.dev/i18n/ja/resize-observer/  
