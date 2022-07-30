@@ -2,7 +2,8 @@
 visually-hidden
 
 # 02
-glide.js
+Swiper - The Most Modern Mobile Touch Slider  
+https://swiperjs.com/
 
 # 03
 preloadJS
