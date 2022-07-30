@@ -2,8 +2,9 @@
 visually-hidden
 
 # 02
-Swiper - The Most Modern Mobile Touch Slider  
-https://swiperjs.com/
+Glide.js | A dependency-free JavaScript ES6 slider and carousel  1
+https://glidejs.com/
+
 
 # 03
 preloadJS
@@ -11,8 +12,12 @@ preloadJS
 # 04
 webP可否判別
 
+# 05
+Swiper - The Most Modern Mobile Touch Slider  
+https://swiperjs.com/
+
 # 06
-- Web Animations API
+Web Animations API
 
 # 07
 - `writing-mode: vertical-rl;`
